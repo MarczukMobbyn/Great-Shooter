@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 433c11dec7be1594caa97925c02bb973, type: 3}
+  m_Name: Pistol
+  m_EditorClassIdentifier: 
+  weaponPrefab: {fileID: 7572802841484776379, guid: 36cc040c6e72c2544a8fc6b2bcd480c0, type: 3}
+  Damage: 2
+  FireRate: 0.2
+  hitVFXPrefab: {fileID: 3089280688385654676, guid: a1c172b10eeac24499ed3dae9e99e3a6, type: 3}
+  IsAutomatic: 0
+  CanZoom: 0
+  ZoomAmount: 10
+  ZoomRotationSpeed: 0.3
+  MagazineSize: 12
+  ShootSound: {fileID: 8300000, guid: e70eb034c8ae4fe42b00d809716998e4, type: 3}
